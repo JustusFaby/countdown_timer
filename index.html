@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="shortcut icon" href="382-3824272_sand-timer-clock-icon-png.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <h1>Countdown Timer</h1>
+        
+        <div class="input-group">
+            <label>
+                <span>Enter Date</span>
+                <input type="date" id="date">
+            </label>
+            <label>
+                <span>Enter Time</span>
+                <input type="time" id="time">
+            </label>
+        </div>
+        
+        <div class="button-group">
+            <button id="calculate">Start Timer</button>
+            <button id="stop">Stop Timer</button>
+            <button id="reset">Reset Timer</button>
+        </div>
+        
+        <div class="countdown">
+            <div>
+                <p class="heading">DAYS</p>
+                <div class="time" id="countDays">0</div>
+            </div>
+            <div>
+                <p class="heading">HOURS</p>
+                <div class="time" id="countHours">0</div>
+            </div>
+            <div>
+                <p class="heading">MINUTES</p>
+                <div class="time" id="countMinutes">0</div>
+            </div>
+            <div>
+                <p class="heading">SECONDS</p>
+                <div class="time" id="countSeconds">0</div>
+            </div>
+        </div>
+        
+
+        <div class="history-container">
+            <div class="history-header">
+                <h2 class="history-title">Timer History</h2>
+                <button id="clearHistory">Clear History</button>
+            </div>
+            <ul id="historyList">
+                <li class="no-history">No timer history yet</li>
+            </ul>
+        </div>
+    </div>
+ 
+    <div>
+        <button id="toggleDarkMode">Switch to dark mode</button>
+    </div>
+
+</body>
+</html>

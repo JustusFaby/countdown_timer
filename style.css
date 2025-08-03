@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body {
+    text-align: center;
+    background-color: #F5E1DA;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+h1 {
+    color: #404040;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.input-group, .button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    color: #3E2723;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
+input {
+    font-size: 18px;
+    padding: 8px;
+    border-radius: 5px;
+    width: 180px;
+    margin-top: 5px;
+}
+
+button {
+    min-width: 120px;
+    padding: 10px;
+    font-size: 18px;
+    background-color: #f3d1c5;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: #3E2723 0px 0px 5px;
+}
+
+.countdown {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.heading {
+    color: black;
+    font-size: 16px;
+    text-transform: uppercase;
+    margin: 5px 0;
+}
+
+.time {
+    background: linear-gradient(#f3d1c5, #3E2723);
+    color: black;
+    font-size: 60px;
+    width: 100px;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: #090909 0px 0px 5px;
+}
+
+/* History styles */
+.history-container {
+    margin-top: 30px;
+    border-top: 2px solid #3E2723;
+    padding-top: 20px;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.history-title {
+    color: #3E2723;
+    font-size: 24px;
+    margin: 0;
+}
+
+#historyList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 300px;
+    overflow-y: auto;
+    background-color: #FFFFFF80;
+    border-radius: 8px;
+}
+
+#historyList li {
+    padding: 12px 15px;
+    border-bottom: 1px solid #f3d1c5;
+    text-align: left;
+}
+
+#historyList li:last-child {
+    border-bottom: none;
+}
+
+.history-time {
+    font-weight: bold;
+    color: #3E2723;
+}
+
+.history-duration {
+    font-size: 14px;
+    color: #555;
+    margin-top: 5px;
+}
+
+.no-history {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
+
+#clearHistory {
+    background-color: #e0c3b9;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+    
+    .time {
+        font-size: 40px;
+        width: 80px;
+    }
+    
+    .input-group, .button-group {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    input, button {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@keyframes flashAnimation {
+    0% { background: linear-gradient(#f3d1c5, #3E2723); }
+    50% { background: red; }
+    100% { background: linear-gradient(#f3d1c5, #3E2723); }
+}
+
+.flash {
+    animation: flashAnimation 1s infinite;
+}
+
+/* for Dark mode */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode h1,
+body.dark-mode .heading,
+body.dark-mode .history-title,
+body.dark-mode .history-time {
+    color: #e0e0e0;
+}
+
+body.dark-mode .input-group label {
+    color: #e0e0e0;
+}
+
+body.dark-mode input {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+}
+
+body.dark-mode button {
+    background-color: #444;
+    color: #fff;
+    box-shadow: 0 0 5px #000;
+}
+
+body.dark-mode #clearHistory {
+    background-color: #555;
+}
+
+body.dark-mode .time {
+    background: linear-gradient(#555, #222);
+    color: #fff;
+    box-shadow: 0 0 5px #000;
+}
+
+body.dark-mode .history-container {
+    border-top-color: #555;
+}
+
+body.dark-mode #historyList {
+    background-color: #1E1E1E80;
+}
+
+body.dark-mode #historyList li {
+    border-bottom-color: #444;
+}
+
+body.dark-mode .history-duration {
+    color: #aaa;
+}
+
+body.dark-mode .no-history {
+    color: #888;
+}
+
+
+body.dark-mode .flash {
+    animation: flashAnimation 1s infinite;
+}
+
+@keyframes flashAnimation {
+    0% { background: linear-gradient(#555, #222); }
+    50% { background: red; }
+    100% { background: linear-gradient(#555, #222); }
+}
